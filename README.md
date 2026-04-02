@@ -1,5 +1,18 @@
 # Retail Profitability Optimization | Discount & Regional Analytics Case Study
 
+End-to-end retail profitability analysis using SQL and Tableau to identify discount-driven margin erosion, category performance gaps, and regional profitability opportunities.
+
+---
+
+## Project Highlights
+- End-to-End Data Analytics Project
+- SQL Data Preparation & Analysis
+- Interactive Tableau Dashboards
+- Business Insights & Recommendations
+- Realistic Retail Business Scenario
+
+---
+
 ## Executive Summary
 Retail organizations often experience strong sales performance without corresponding profitability. This project analyzes retail sales data to identify discount-driven margin erosion, underperforming product categories, and regional profitability gaps.
 
@@ -20,6 +33,18 @@ Retail organizations often experience strong sales performance without correspon
 
 ## Regional Profitability Analysis
 ![Regional Dashboard](dashboards/Regional_Profitability_Analysis.png)
+
+---
+
+## Tools Used
+- SQL (SQLite)
+- Tableau
+- CSV Dataset (Superstore)
+
+---
+
+## Project Workflow
+Data Collection → SQL Data Preparation → Exploratory Analysis → Tableau Dashboard Development → Business Insights & Recommendations
 
 ---
 
